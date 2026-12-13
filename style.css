@@ -575,5 +575,6 @@ body.locked #lock,body.locked #gift{touch-action:none}
 #openBtn::before{left:0;right:0;top:-11px;height:22px;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20120%2024%22%20preserveAspectRatio%3D%22none%22%3E%3Cpath%20fill%3D%22%23fff%22%20d%3D%22M4%2014C0%206%2012%203%2022%205C30-1%2046%200%2054%204C64-1%2080%200%2088%204C100%201%20118%205%20116%2013C114%2019%20106%2017%20102%2013C98%2010%2092%2011%2090%2016C87%2023%2079%2022%2079%2015C79%2011%2070%2010%2064%2012C58%2015%2056%2020%2050%2019C44%2018%2046%2012%2039%2011C32%2010%2030%2014%2027%2017C22%2022%2015%2018%2016%2013C13%2011%207%2019%204%2014Z%22/%3E%3C/svg%3E") center/100% 100% no-repeat}
 .vinyl-wrap{--d:min(250px,68vw);width:var(--d);height:var(--d);min-width:var(--d);min-height:var(--d);flex:none}
 .vinyl{position:absolute;left:0;top:0;width:var(--d);height:var(--d);overflow:hidden;
-  -webkit-mask-image:-webkit-radial-gradient(white,black)}
+  -webkit-mask-image:radial-gradient(white,black);
+  mask-image:radial-gradient(white,black)}
 .vinyl .label{width:calc(var(--d) * .38);height:calc(var(--d) * .38)}
